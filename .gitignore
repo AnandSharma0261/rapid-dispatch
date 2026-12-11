@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.DS_Store
+# Brief from the hiring team, kept out of the repo
+ASSIGNMENT.md
+# Personal prep notes
+RapidDispatch-Project-Guide.pdf
