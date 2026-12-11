@@ -1,0 +1,98 @@
+.board {
+  margin-top: 20px;
+}
+
+.board__cols {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(230px, 1fr));
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.col {
+  background: #eceef2;
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+}
+
+.col__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  border-top: 4px solid;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.col__count {
+  background: #fff;
+  border-radius: 999px;
+  padding: 0 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.col__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 8px 8px;
+}
+
+.col__empty {
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  padding: 24px 0;
+}
+
+.status-border--requested { border-color: var(--s-requested); }
+.status-border--assigned { border-color: var(--s-assigned); }
+.status-border--en_route { border-color: var(--s-en_route); }
+.status-border--at_pickup { border-color: var(--s-at_pickup); }
+.status-border--to_hospital { border-color: var(--s-to_hospital); }
+
+.status-bg--requested { background: var(--s-requested); }
+.status-bg--assigned { background: var(--s-assigned); }
+.status-bg--en_route { background: var(--s-en_route); }
+.status-bg--at_pickup { background: var(--s-at_pickup); }
+.status-bg--to_hospital { background: var(--s-to_hospital); }
+.status-bg--completed { background: var(--s-completed); }
+.status-bg--cancelled { background: var(--s-cancelled); }
+
+.timeline {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 8px 0 0;
+  border-top: 1px dashed var(--border);
+  font-size: 12px;
+}
+
+.timeline li {
+  display: grid;
+  grid-template-columns: 10px 1fr auto;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 0;
+}
+
+.timeline time {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.timeline__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.timeline__muted {
+  font-size: 12px;
+  color: var(--muted);
+}
