@@ -10,6 +10,13 @@ A small app to book and dispatch ambulances in Hyderabad. The dispatcher creates
 
 All data is made up. No real patient details are used anywhere.
 
+## Live demo
+
+- Dispatcher page: https://rapid-dispatch-kappa.vercel.app
+- API: https://rapid-dispatch-l9gt.onrender.com (try `/ambulances` or `/health`)
+
+The API and database are on Render's free plan and the page is on Vercel. The free API goes to sleep when nobody uses it, so the first visit can take about 50 seconds. The page shows "Offline · retrying" until it wakes up, then works normally. SMS messages show up in the Render logs.
+
 ## How to run
 
 You only need Docker.
